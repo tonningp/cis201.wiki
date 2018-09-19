@@ -1,1 +1,1 @@
-Custom Footer
+`while(true) ;`
